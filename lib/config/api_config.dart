@@ -1,7 +1,7 @@
 // API Configuration
 // TODO: Replace with your Netlify URL
 class ApiConfig {
-  static const String baseUrl = 'https://YOUR-SITE.netlify.app/.netlify/functions';
+  static const String baseUrl = 'https://investigators-burlington-button-harvest.trycloudflare.com/.netlify/functions';
   
   // Endpoints
   static const String tasksCreateOne = '/tasks_createone';
